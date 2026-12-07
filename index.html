@@ -277,10 +277,10 @@
   .follow:hover{border-color:#111;background:#111;color:#fff}
   .follow svg{width:12px;height:12px}
   .insta-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
-  .insta-grid figure{position:relative;aspect-ratio:1/1;overflow:hidden;background:var(--gray)}
-  .insta-grid img{width:100%;height:100%;object-fit:cover}
-  .insta-grid figure::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,0);transition:.3s}
-  .insta-grid figure:hover::after{background:rgba(0,0,0,.12)}
+  .insta-grid .insta-item{position:relative;display:block;aspect-ratio:1/1;overflow:hidden;background:var(--gray);-webkit-tap-highlight-color:transparent}
+  .insta-grid .insta-item img{width:100%;height:100%;object-fit:cover}
+  .insta-grid .insta-item::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,0);transition:.3s}
+  .insta-grid .insta-item:hover::after,.insta-grid .insta-item:focus-visible::after{background:rgba(0,0,0,.12)}
   .insta-note{font-size:10px;color:var(--sub);line-height:1.65;margin-top:12px}
 
   /* ── faq ── */
@@ -565,7 +565,7 @@
         <li><a href="#philosophy">보육철학</a></li>
         <li><a href="#classes">반 안내</a></li>
         <li><a href="#spec">시설·안전</a></li>
-        <li><a href="#insta">사진</a></li>
+        <li><a href="#insta">인스타</a></li>
         <li><a href="#apply">입학 안내</a></li>
         <li><a href="#visit">오시는 길</a></li>
       </ul>
@@ -798,18 +798,18 @@
           <span class="ig"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17" cy="7" r="1.1" fill="currentColor" stroke="none"/></svg></span>
           <div><b>@cheongcheon.ye</b><span>아이들의 하루 · Instagram</span></div>
         </div>
-        <a class="follow" href="https://www.instagram.com/" target="_blank" rel="noopener">
+        <a class="follow" data-insta-link href="https://www.instagram.com/cheongcheon.ye/" target="_blank" rel="noopener" aria-label="청천예어린이집 인스타그램 열기">
           Instagram
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
         </a>
       </div>
       <div class="insta-grid">
-        <figure><img src="img/gallery-1.jpg" alt="선생님과 아이들이 바닥에 둘러앉아 놀이하는 모습" width="1600" height="1068" loading="lazy"></figure>
-        <figure><img src="img/gallery-2.jpg" alt="러그 위에서 원목 블록을 만지는 아기" width="1600" height="1067" loading="lazy"></figure>
-        <figure><img src="img/art.jpg" alt="선생님과 아이들이 색을 맞춰보며 미술 놀이를 하는 모습" width="1600" height="1068" loading="lazy"></figure>
-        <figure><img src="img/gallery-3.jpg" alt="원목 교구를 손끝으로 만지는 아이" width="1600" height="1067" loading="lazy"></figure>
-        <figure><img src="img/gallery-4.jpg" alt="놀이터 미끄럼틀에서 노는 아이" width="1600" height="1067" loading="lazy"></figure>
-        <figure><img src="img/routine.jpg" alt="선생님이 아이들에게 그림책을 읽어주는 모습" width="1600" height="1067" loading="lazy"></figure>
+        <a class="insta-item" data-insta-link href="https://www.instagram.com/cheongcheon.ye/" target="_blank" rel="noopener" aria-label="청천예어린이집 인스타그램 사진 1"><img src="img/gallery-1.jpg" alt="선생님과 아이들이 바닥에 둘러앉아 놀이하는 모습" width="1600" height="1068" loading="lazy"></a>
+        <a class="insta-item" data-insta-link href="https://www.instagram.com/cheongcheon.ye/" target="_blank" rel="noopener" aria-label="청천예어린이집 인스타그램 사진 2"><img src="img/gallery-2.jpg" alt="러그 위에서 원목 블록을 만지는 아기" width="1600" height="1067" loading="lazy"></a>
+        <a class="insta-item" data-insta-link href="https://www.instagram.com/cheongcheon.ye/" target="_blank" rel="noopener" aria-label="청천예어린이집 인스타그램 사진 3"><img src="img/art.jpg" alt="선생님과 아이들이 색을 맞춰보며 미술 놀이를 하는 모습" width="1600" height="1068" loading="lazy"></a>
+        <a class="insta-item" data-insta-link href="https://www.instagram.com/cheongcheon.ye/" target="_blank" rel="noopener" aria-label="청천예어린이집 인스타그램 사진 4"><img src="img/gallery-3.jpg" alt="원목 교구를 손끝으로 만지는 아이" width="1600" height="1067" loading="lazy"></a>
+        <a class="insta-item" data-insta-link href="https://www.instagram.com/cheongcheon.ye/" target="_blank" rel="noopener" aria-label="청천예어린이집 인스타그램 사진 5"><img src="img/gallery-4.jpg" alt="놀이터 미끄럼틀에서 노는 아이" width="1600" height="1067" loading="lazy"></a>
+        <a class="insta-item" data-insta-link href="https://www.instagram.com/cheongcheon.ye/" target="_blank" rel="noopener" aria-label="청천예어린이집 인스타그램 사진 6"><img src="img/routine.jpg" alt="선생님이 아이들에게 그림책을 읽어주는 모습" width="1600" height="1067" loading="lazy"></a>
       </div>
       <p class="insta-note">※ 인스타그램 계정과 사진은 데모용 예시입니다. 사진은 분위기를 전하기 위한 무료 라이선스 이미지이며, 실제 원의 사진과 공식 계정으로 연결해 드립니다.</p>
     </div>
@@ -1254,6 +1254,36 @@
       });
     }, {rootMargin:'-40% 0px -50% 0px'});
     catTargets.forEach(function(el){ if (el) catIO.observe(el); });
+  }
+
+  /* instagram — handle lives here only */
+  var INSTA_HANDLE = 'cheongcheon.ye';
+  var INSTA_WEB = 'https://www.instagram.com/' + INSTA_HANDLE + '/';
+  var INSTA_APP = 'instagram://user?username=' + INSTA_HANDLE;
+  var instaNodes = Array.prototype.slice.call(document.querySelectorAll('[data-insta-link]'));
+  instaNodes.forEach(function(a){
+    a.setAttribute('href', INSTA_WEB);
+    a.setAttribute('target', '_blank');
+    a.setAttribute('rel', 'noopener');
+  });
+  var instaAppFirst = (window.matchMedia && matchMedia('(pointer:coarse)').matches) || /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+  if (instaAppFirst) {
+    instaNodes.forEach(function(a){
+      a.addEventListener('click', function(e){
+        if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+        e.preventDefault();
+        var fallback = setTimeout(function(){
+          if (document.visibilityState !== 'visible') return;
+          var w = window.open(INSTA_WEB, '_blank');
+          if (w) { try { w.opener = null; } catch (_) {} }
+          else { window.location.href = INSTA_WEB; }
+        }, 700);
+        var drop = function(){ if (document.visibilityState === 'hidden') clearTimeout(fallback); };
+        document.addEventListener('visibilitychange', drop);
+        window.location.href = INSTA_APP;
+        setTimeout(function(){ document.removeEventListener('visibilitychange', drop); }, 2200);
+      });
+    });
   }
 
   /* demo consultation form */
